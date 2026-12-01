@@ -1,0 +1,159 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tweedledum and Tweedledee · Step Practice · AIC Algebra 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lexend:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><a href="index.html" class="back">‹ All problems</a><span class="tnav"><span class="pof">Problem 6 of 12</span><a href="ch7-l2-13.html">‹ Prev</a><a href="ch7-l3-10.html">Next ›</a></span><img src="aic-logo-round.png" alt="AIC" class="logo"></header>
+<main id="app"></main>
+<nav class="pnav"><div class="pof2">Problem 6 of 12</div><div class="prow"><a href="ch7-l2-13.html" class="pbtn alt">‹ Previous</a><a href="ch7-l3-10.html" class="pbtn">Next problem ›</a></div></nav>
+<script>
+window.PROBLEM = {
+ "id": "ch7-l2-iv",
+ "chapter": "Chapter 7",
+ "lesson": "Lesson 2",
+ "number": "Set IV (p. 248)",
+ "title": "Tweedledum and Tweedledee",
+ "text": "Tweedledum said to Tweedledee: “The sum of <b>your</b> weight and twice <b>mine</b> is 361 pounds.”<br>Tweedledee said to Tweedledum: “Contrariwise, the sum of <b>your</b> weight and twice <b>mine</b> is 362 pounds.”<br>How much does each one weigh?",
+ "tracker": [
+  "Eq. 1",
+  "Eq. 2",
+  "Add",
+  "Subtract",
+  "Solve",
+  "Done"
+ ],
+ "steps": [
+  {
+   "label": "Eq. 1",
+   "q": "Let <b>m</b> = Tweedledum's weight and <b>e</b> = Tweedledee's weight. Tweedledum is talking to Tweedledee. Which equation matches his sentence?",
+   "correct": 0,
+   "choices": [
+    {
+     "html": "e + 2m = 361",
+     "why": ""
+    },
+    {
+     "html": "m + 2e = 361",
+     "why": "Tweedledum says “<b>your</b> weight” to Tweedledee, so “your” is e and “mine” is m."
+    },
+    {
+     "html": "2(e + m) = 361",
+     "why": "“Twice mine” doubles only the speaker's weight, not both."
+    },
+    {
+     "html": "e + m = 361",
+     "why": "He says twice <b>his</b> weight: 2m."
+    }
+   ],
+   "right": "The speaker is Tweedledum, so “mine” = m and “your” = e. Your weight plus twice mine: <b>e + 2m = 361</b>."
+  },
+  {
+   "label": "Eq. 2",
+   "q": "Now Tweedledee speaks to Tweedledum. Which equation matches?",
+   "correct": 2,
+   "choices": [
+    {
+     "html": "e + 2m = 362",
+     "why": "That's the first sentence again. Now the speaker is Tweedledee, so “mine” = e."
+    },
+    {
+     "html": "2m + 2e = 362",
+     "why": "Only the speaker's weight is doubled."
+    },
+    {
+     "html": "m + 2e = 362",
+     "why": ""
+    },
+    {
+     "html": "m − 2e = 362",
+     "why": "“Sum” means add."
+    }
+   ],
+   "right": "The speaker is Tweedledee: “your” = m, “mine” = e. So <b>m + 2e = 362</b>."
+  },
+  {
+   "label": "Add",
+   "q": "Neither letter cancels yet. Try adding:<div style=\"margin:8px 0 4px 18px;line-height:1.8\"><b>e + 2m = 361</b><br><b>m + 2e = 362</b></div>What do you get, and what can you simplify it to?",
+   "correct": 1,
+   "choices": [
+    {
+     "html": "3e + 3m = 723, so e + m = 723",
+     "why": "Divide <b>both</b> sides by 3: 723 ÷ 3 = 241."
+    },
+    {
+     "html": "3e + 3m = 723, so e + m = 241",
+     "why": ""
+    },
+    {
+     "html": "2e + 2m = 723",
+     "why": "e + 2e = 3e and 2m + m = 3m."
+    },
+    {
+     "html": "e + m = 1",
+     "why": "That's what subtracting gives (almost). Adding gives 3e + 3m = 723."
+    }
+   ],
+   "right": "e + 2e = 3e, 2m + m = 3m, 361 + 362 = 723. So 3e + 3m = 723. Divide every term by 3: <b>e + m = 241</b>. Together they weigh 241 pounds."
+  },
+  {
+   "label": "Subtract",
+   "q": "Now subtract the first equation from the second: (m + 2e) − (e + 2m) = 362 − 361. What do you get?",
+   "correct": 3,
+   "choices": [
+    {
+     "html": "e + m = 1",
+     "why": "Subtracting 2m from m gives <b>−m</b>, not +m."
+    },
+    {
+     "html": "3e − 3m = 1",
+     "why": "2e − e is just e, and m − 2m is −m."
+    },
+    {
+     "html": "e − m = 723",
+     "why": "The right sides subtract: 362 − 361 = 1."
+    },
+    {
+     "html": "e − m = 1",
+     "why": ""
+    }
+   ],
+   "right": "2e − e = e and m − 2m = −m, and 362 − 361 = 1. So <b>e − m = 1</b>: Tweedledee is 1 pound heavier."
+  },
+  {
+   "label": "Solve",
+   "q": "Now solve the easy pair  e + m = 241  and  e − m = 1. How much does each weigh?",
+   "correct": 2,
+   "choices": [
+    {
+     "html": "Tweedledee 120, Tweedledum 121",
+     "why": "e − m = 1 says <b>e</b> is the bigger one, so Tweedledee is 121."
+    },
+    {
+     "html": "Both weigh 120.5",
+     "why": "Then e − m would be 0, not 1."
+    },
+    {
+     "html": "Tweedledee 121, Tweedledum 120",
+     "why": ""
+    },
+    {
+     "html": "Tweedledee 242, Tweedledum 1",
+     "why": "242 is 2e. Divide by 2: e = 121."
+    }
+   ],
+   "right": "Add the two new equations: 2e = 242, so <b>e = 121</b>. Then m = 241 − 121 = <b>120</b>. Check: 121 + 2(120) = 361 ✔ and 120 + 2(121) = 362 ✔."
+  }
+ ],
+ "solution": [
+  "Tweedledum (m) speaking: <b>e + 2m = 361</b>",
+  "Tweedledee (e) speaking: <b>m + 2e = 362</b>",
+  "Add: 3e + 3m = 723 → <b>e + m = 241</b>",
+  "Subtract: <b>e − m = 1</b>",
+  "Add those: 2e = 242 → <b>e = 121</b>, so <b>m = 120</b>",
+  "Check: 121 + 240 = 361 ✔ and 120 + 242 = 362 ✔",
+  "<b>Tweedledee weighs 121 pounds and Tweedledum weighs 120 pounds.</b>"
+ ]
+};
+</script>
+<script src="engine.js"></script></body></html>

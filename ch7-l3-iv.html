@@ -1,0 +1,158 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Prisoner&#39;s Shortcut · Step Practice · AIC Algebra 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lexend:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><a href="index.html" class="back">‹ All problems</a><span class="tnav"><span class="pof">Problem 9 of 12</span><a href="ch7-l3-11.html">‹ Prev</a><a href="ch7-l4-5.html">Next ›</a></span><img src="aic-logo-round.png" alt="AIC" class="logo"></header>
+<main id="app"></main>
+<nav class="pnav"><div class="pof2">Problem 9 of 12</div><div class="prow"><a href="ch7-l3-11.html" class="pbtn alt">‹ Previous</a><a href="ch7-l4-5.html" class="pbtn">Next problem ›</a></div></nav>
+<script>
+window.PROBLEM = {
+ "id": "ch7-l3-iv",
+ "chapter": "Chapter 7",
+ "lesson": "Lesson 3",
+ "number": "Set IV (p. 254)",
+ "title": "The Prisoner's Shortcut",
+ "text": "In the cartoon on page 254, a prisoner is working out these simultaneous equations on the floor of his cell. Can you figure out an <b>easy</b> way to solve them?<div style=\"margin:8px 0 4px 18px;line-height:1.8\"><b>55x + 45y = 520</b><br><b>45x + 55y = 480</b></div>",
+ "tracker": [
+  "Notice",
+  "Add",
+  "Subtract",
+  "Solve",
+  "Check",
+  "Done"
+ ],
+ "steps": [
+  {
+   "label": "Notice",
+   "q": "Multiplying to match terms here would mean big numbers (like ×9 and ×11). What do you notice about these two equations?",
+   "correct": 0,
+   "choices": [
+    {
+     "html": "The numbers 55 and 45 just trade places",
+     "why": ""
+    },
+    {
+     "html": "Nothing; you have to multiply",
+     "why": "You could, but there's an easier way. Look at where 55 and 45 sit in each equation."
+    },
+    {
+     "html": "The y-terms are opposites",
+     "why": "45y and 55y aren't opposites. Both are positive and they're different sizes."
+    },
+    {
+     "html": "The x-terms are the same",
+     "why": "55x and 45x are different."
+    }
+   ],
+   "right": "The coefficients swap: 55x + 45y and 45x + 55y. When that happens, adding gives equal coefficients and subtracting gives equal coefficients too. Both turn into very simple equations."
+  },
+  {
+   "label": "Add",
+   "q": "Add the equations. What do you get, and what does it simplify to?",
+   "correct": 3,
+   "choices": [
+    {
+     "html": "100x + 100y = 1000, so x + y = 1000",
+     "why": "Divide <b>both</b> sides by 100: 1000 ÷ 100 = 10."
+    },
+    {
+     "html": "100xy = 1000",
+     "why": "x-terms and y-terms are unlike terms. They stay separate: 100x + 100y."
+    },
+    {
+     "html": "10x − 10y = 40",
+     "why": "That's subtracting. Adding gives 100x + 100y."
+    },
+    {
+     "html": "100x + 100y = 1000, so x + y = 10",
+     "why": ""
+    }
+   ],
+   "right": "55x + 45x = 100x, 45y + 55y = 100y, 520 + 480 = 1000. Divide every term by 100: <b>x + y = 10</b>."
+  },
+  {
+   "label": "Subtract",
+   "q": "Now subtract the second equation from the first. What do you get?",
+   "correct": 1,
+   "choices": [
+    {
+     "html": "10x + 10y = 40, so x + y = 4",
+     "why": "45y − 55y = −10y, so the y-term is negative."
+    },
+    {
+     "html": "10x − 10y = 40, so x − y = 4",
+     "why": ""
+    },
+    {
+     "html": "10x − 10y = 1000",
+     "why": "Subtract the right sides: 520 − 480 = 40."
+    },
+    {
+     "html": "−10x + 10y = 40",
+     "why": "55x − 45x = +10x. Subtract the <b>second</b> from the <b>first</b>."
+    }
+   ],
+   "right": "55x − 45x = 10x, 45y − 55y = −10y, 520 − 480 = 40. Divide by 10: <b>x − y = 4</b>."
+  },
+  {
+   "label": "Solve",
+   "q": "Solve the easy pair  x + y = 10  and  x − y = 4.",
+   "correct": 2,
+   "choices": [
+    {
+     "html": "(3, 7)",
+     "why": "That's backwards. x − y = 4 says x is the bigger one."
+    },
+    {
+     "html": "(14, −4)",
+     "why": "14 is 2x. Divide by 2 for x, then y = 10 − 7."
+    },
+    {
+     "html": "(7, 3)",
+     "why": ""
+    },
+    {
+     "html": "(5, 5)",
+     "why": "Then x − y would be 0, not 4."
+    }
+   ],
+   "right": "Add them: 2x = 14, so <b>x = 7</b>. Then 7 + y = 10, so <b>y = 3</b>."
+  },
+  {
+   "label": "Check",
+   "q": "Check (7, 3) in the prisoner's original equations.",
+   "correct": 3,
+   "choices": [
+    {
+     "html": "55(7) + 45(3) = 520 ✔ only",
+     "why": "Check the second equation too: 45(7) + 55(3)."
+    },
+    {
+     "html": "Neither works",
+     "why": "55(7) = 385 and 45(3) = 135, and 385 + 135 = 520 ✔."
+    },
+    {
+     "html": "It works because x + y = 10",
+     "why": "The easy equations came from the originals. Check the originals."
+    },
+    {
+     "html": "385 + 135 = 520 ✔ and 315 + 165 = 480 ✔",
+     "why": ""
+    }
+   ],
+   "right": "55(7) + 45(3) = 385 + 135 = 520 ✔ and 45(7) + 55(3) = 315 + 165 = 480 ✔. Solution: <b>(7, 3)</b>."
+  }
+ ],
+ "solution": [
+  "The coefficients 55 and 45 trade places, so add <b>and</b> subtract",
+  "Add: 100x + 100y = 1000 → <b>x + y = 10</b>",
+  "Subtract: 10x − 10y = 40 → <b>x − y = 4</b>",
+  "Add those: 2x = 14 → <b>x = 7</b>; then <b>y = 3</b>",
+  "Check: 385 + 135 = 520 ✔ and 315 + 165 = 480 ✔",
+  "Solution: <b>(7, 3)</b>"
+ ]
+};
+</script>
+<script src="engine.js"></script></body></html>
